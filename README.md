@@ -5,7 +5,7 @@
 ### Robotics Perception · Autonomous Driving · 3D Gaussian Splatting
 
 Incoming M.S. Robotics student at the University of Michigan  
-First Class Honours EEE graduate from City University of Hong Kong
+First Class Honours EEE graduate (cum laude) from City University of Hong Kong
 
 [![GitHub](https://img.shields.io/badge/GitHub-MuERsese-181717?style=flat-square&logo=github)](https://github.com/MuERsese)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aobo_Guo-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aobo-guo040510)
@@ -35,23 +35,45 @@ I build perception systems that connect **geometry, optimization, and learning**
 
 ## Technical toolbox
 
+**Optimization & geometry**
+
+![Ceres Solver](https://img.shields.io/badge/Ceres_Solver-7C3AED?style=flat-square)
+![g2o](https://img.shields.io/badge/g2o-6D28D9?style=flat-square)
+![Sophus](https://img.shields.io/badge/Sophus-5B21B6?style=flat-square)
+![Eigen](https://img.shields.io/badge/Eigen-4338CA?style=flat-square)
+![Nonlinear Least Squares](https://img.shields.io/badge/Nonlinear_Least_Squares-3730A3?style=flat-square)
+![Pose-Graph Optimization](https://img.shields.io/badge/Pose--Graph_Optimization-312E81?style=flat-square)
+
 **Robotics & 3D vision**
 
 ![ROS](https://img.shields.io/badge/ROS%2FROS2-22314E?style=flat-square&logo=ros&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch%20%2F%20CUDA-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![SLAM](https://img.shields.io/badge/SLAM-0F766E?style=flat-square)
+![LiDAR-Visual-Inertial Fusion](https://img.shields.io/badge/LiDAR--Visual--Inertial_Fusion-0E7490?style=flat-square)
+![Stereo Reconstruction](https://img.shields.io/badge/Stereo_Reconstruction-0369A1?style=flat-square)
+![3DGS](https://img.shields.io/badge/3D_Gaussian_Splatting-2563EB?style=flat-square)
 ![COLMAP](https://img.shields.io/badge/COLMAP-3D_Reconstruction-2F6F9F?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![PCL](https://img.shields.io/badge/PCL-Point_Clouds-3070A8?style=flat-square)
-![SLAM](https://img.shields.io/badge/SLAM-Sensor_Fusion-0F766E?style=flat-square)
 
-**Optimization & development**
+**Programming & machine learning**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ceres](https://img.shields.io/badge/Ceres%20%2F%20g2o-Nonlinear_Optimization-7C3AED?style=flat-square)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-E86E05?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-8B5CF6?style=flat-square)
+
+**Systems & tools**
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![NVIDIA Jetson Xavier](https://img.shields.io/badge/NVIDIA_Jetson_Xavier-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![FPGA](https://img.shields.io/badge/FPGA-DC2626?style=flat-square)
 
 ## Education & recognition
 
