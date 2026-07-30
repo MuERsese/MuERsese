@@ -75,11 +75,10 @@ I build perception systems that connect **geometry, optimization, and learning**
 ![NVIDIA Jetson Xavier](https://img.shields.io/badge/NVIDIA_Jetson_Xavier-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![FPGA](https://img.shields.io/badge/FPGA-DC2626?style=flat-square)
 
-## Education & recognition
+## Education
 
 - **University of Michigan, Ann Arbor** — M.S. in Robotics, incoming Fall 2026
 - **City University of Hong Kong** — B.Eng. in Electrical and Electronic Engineering, First Class Honours · cum laude
-- **Recognition** — Chan Sui Hung Best Student Award · Mentor Service Award · HSBC Prosperity Hall Tutor & IT Team Lead
 
 ---
 
