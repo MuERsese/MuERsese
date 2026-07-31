@@ -7,7 +7,7 @@
 Incoming M.S. Robotics student at the University of Michigan  
 First Class Honours EEE graduate (cum laude) from City University of Hong Kong
 
-[![GitHub](https://img.shields.io/badge/GitHub-MuERsese-181717?style=flat-square&logo=github)](https://github.com/MuERsese)
+[![Resume](https://img.shields.io/badge/Resume-PDF-B31B1B?style=flat-square&logo=adobeacrobat&logoColor=white)](https://github.com/MuERsese/MuERsese/blob/main/Aobo_Guo_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aobo_Guo-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aobo-guo040510)
 [![Email](https://img.shields.io/badge/Email-aoboguo%40umich.edu-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aoboguo@umich.edu)
 
