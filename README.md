@@ -4,7 +4,7 @@
 
 ### Robotics Perception · Autonomous Driving · 3D Gaussian Splatting
 
-Incoming M.S. Robotics student at the University of Michigan  
+M.S. Robotics student at the University of Michigan  
 First Class Honours EEE graduate (cum laude) from City University of Hong Kong
 
 [![Resume](https://img.shields.io/badge/Resume-PDF-B31B1B?style=flat-square&logo=adobeacrobat&logoColor=white)](https://github.com/MuERsese/MuERsese/blob/main/Aobo_Guo_Resume.pdf)
