@@ -24,6 +24,20 @@ I build perception systems that connect **geometry, optimization, and learning**
 - 🤖 Benchmarking LiDAR-visual-inertial fusion under dynamic and GNSS-denied conditions
 - 🌊 Developing stereo measurement and panoramic reconstruction for underwater robots
 
+## Latest project: Botlab (ROB 550)
+
+[Botlab](https://github.com/MuERsese/botlab) is a ROS 2 Jazzy autonomy stack for the MBot Classic, combining motion control, mapping, localization, planning and exploration for the ROB 550 competition.
+
+**Control & odometry:** rotate-translate-rotate and pure pursuit controllers, wheel PID and gyro-assisted odometry.
+
+**SLAM & navigation:** occupancy-grid mapping, Monte Carlo localization, path planning and frontier exploration.
+
+**Competition missions:** accuracy and speed runs, factory patrol and warehouse challenge.
+
+**Demos:** [Accuracy run](https://drive.google.com/file/d/1Iq7l8cBk_i9N3-dJ6_P_RnlgxlCgSvOy/view?usp=sharing) · [Speed run](https://drive.google.com/file/d/1HHdjXwNJa_zAxn2_8IoXpUwcZ22IleJ6/view?usp=sharing)
+
+[Code](https://github.com/MuERsese/botlab) · [Competition details](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html)
+
 ## Selected work
 
 | Project | What I built |
