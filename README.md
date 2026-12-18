@@ -24,15 +24,19 @@ I build perception systems that connect **geometry, optimization, and learning**
 - 🤖 Benchmarking LiDAR-visual-inertial fusion under dynamic and GNSS-denied conditions
 - 🌊 Developing stereo measurement and panoramic reconstruction for underwater robots
 
-## Latest project: Botlab (ROB 550)
+## Latest project: MBot Autonomy Stack
 
-[Botlab](https://github.com/MuERsese/botlab) is a ROS 2 Jazzy autonomy stack for the MBot Classic, combining motion control, mapping, localization, planning and exploration for the ROB 550 competition.
+[Botlab](https://github.com/MuERsese/botlab) is a ROS 2 Jazzy autonomy stack for the MBot Classic, connecting motion control and odometry with mapping, localization, planning, exploration and task execution. Developed for ROB 550 Botlab.
+
+| Speed run | Accuracy run |
+| :---: | :---: |
+| ![MBot navigating an obstacle course during a speed run](https://raw.githubusercontent.com/MuERsese/botlab/main/speed-run.gif) | ![MBot navigating an obstacle course during an accuracy run](https://raw.githubusercontent.com/MuERsese/botlab/main/accuracy-run.gif) |
 
 **Control & odometry:** rotate-translate-rotate and pure pursuit controllers, wheel PID and gyro-assisted odometry.
 
 **SLAM & navigation:** occupancy-grid mapping, Monte Carlo localization, path planning and frontier exploration.
 
-**Competition missions:** accuracy and speed runs, factory patrol and warehouse challenge.
+**Autonomous missions:** accuracy and speed runs, factory patrol and warehouse challenge.
 
 **Demos:** [Accuracy run](https://drive.google.com/file/d/1Iq7l8cBk_i9N3-dJ6_P_RnlgxlCgSvOy/view?usp=sharing) · [Speed run](https://drive.google.com/file/d/1HHdjXwNJa_zAxn2_8IoXpUwcZ22IleJ6/view?usp=sharing)
 
