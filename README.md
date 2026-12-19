@@ -26,11 +26,19 @@ I build perception systems that connect **geometry, optimization, and learning**
 
 ## Latest project: MBot Autonomy Stack
 
-[Botlab](https://github.com/MuERsese/botlab) is a ROS 2 Jazzy autonomy stack for the MBot Classic, connecting motion control and odometry with mapping, localization, planning, exploration and task execution. Developed for ROB 550 Botlab.
+[Botlab](https://github.com/MuERsese/botlab) is a ROS 2 Jazzy autonomy stack for the MBot Classic, connecting motion control and odometry with mapping, localization, planning, exploration and task execution. Developed for the ROB 550 Botlab competition.
+
+**Competition footage**
+
+| Competition course | Competition maze |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/MuERsese/botlab/main/competition-course.gif" alt="MBot on the competition course" width="320" height="180"> | <img src="https://raw.githubusercontent.com/MuERsese/botlab/main/competition-maze.gif" alt="MBot in the competition maze" width="320" height="180"> |
+
+**Speed and accuracy runs**
 
 | Speed run | Accuracy run |
 | :---: | :---: |
-| ![MBot navigating an obstacle course during a speed run](https://raw.githubusercontent.com/MuERsese/botlab/main/speed-run.gif) | ![MBot navigating an obstacle course during an accuracy run](https://raw.githubusercontent.com/MuERsese/botlab/main/accuracy-run.gif) |
+| <img src="https://raw.githubusercontent.com/MuERsese/botlab/main/speed-run.gif" alt="MBot navigating an obstacle course during a speed run" width="320" height="180"> | <img src="https://raw.githubusercontent.com/MuERsese/botlab/main/accuracy-run.gif" alt="MBot navigating an obstacle course during an accuracy run" width="320" height="180"> |
 
 **Control & odometry:** rotate-translate-rotate and pure pursuit controllers, wheel PID and gyro-assisted odometry.
 
